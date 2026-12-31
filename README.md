@@ -37,6 +37,11 @@ The calculator result and rate card use sample numbers ("Sample Creator", 50,000
 
 TypeScript monorepo (Turborepo, npm workspaces) · shared pricing engine (`core`) · Next.js 16 + React 19 + Tailwind CSS 4, exported as a static site · Expo / React Native app reusing the same engine · Vercel
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 The source code is kept in a private repository. This screenshot of it on GitHub shows that it exists and who owns it:
